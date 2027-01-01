@@ -50,7 +50,7 @@ jobs:
           test -n "$v" || { echo "no pinned uv image in bot/Dockerfile" >&2; exit 1; }
           echo "version=$v" >> "$GITHUB_OUTPUT"
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           version: ${{ steps.uv.outputs.version }}
           working-directory: bot
@@ -87,7 +87,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
         with:
           # Same major as dashboard/Dockerfile's node:22-alpine.
           node-version: "22"
@@ -127,7 +127,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1  # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce  # v7.2.0
         with:
           node-version: "22"
           cache: npm
@@ -175,7 +175,7 @@ jobs:
           test -n "$v" || { echo "no pinned uv image in bot/Dockerfile" >&2; exit 1; }
           echo "version=$v" >> "$GITHUB_OUTPUT"
 
-      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d  # v10.4.0
+      - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951  # v10.4.2
         with:
           version: ${{ steps.uv.outputs.version }}
           working-directory: bot
